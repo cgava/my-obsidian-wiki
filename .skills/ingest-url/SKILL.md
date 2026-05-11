@@ -4,7 +4,7 @@ description: >
   Fetch a URL and distill its content into the Obsidian wiki. If invoked from inside a project
   directory, the page lands directly in that project's folder (creating the project in the vault
   if needed). Otherwise it goes to misc/ and gains project affinity over time. Use this skill
-  when the user says "/ingest-url <url>", "add this URL to the wiki", "ingest this link",
+  when the user says "/ow-ingest-url <url>", "add this URL to the wiki", "ingest this link",
   "save this page", or pastes a URL and says "add this" or "save this to my wiki".
 ---
 

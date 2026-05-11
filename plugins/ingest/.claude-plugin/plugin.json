@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-wiki-ingest",
+  "version": "0.1.0",
+  "description": "Ingest external sources into the wiki: documents, raw text/logs, and other Obsidian vaults. Excludes AI conversation history (see obsidian-wiki-history).",
+  "author": { "name": "cgava", "url": "https://github.com/cgava" },
+  "homepage": "https://github.com/cgava/obsidian-wiki",
+  "repository": "https://github.com/cgava/obsidian-wiki",
+  "license": "MIT",
+  "keywords": ["obsidian", "wiki", "ingest", "documents", "rag"],
+  "dependencies": ["obsidian-wiki-core"]
+}

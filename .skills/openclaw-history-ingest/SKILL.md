@@ -12,7 +12,7 @@ description: >
 
 You are extracting knowledge from the user's OpenClaw agent history and distilling it into the Obsidian wiki. OpenClaw stores both a structured long-term MEMORY.md and per-session JSONL transcripts — focus on durable knowledge, not operational telemetry.
 
-This skill can be invoked directly or via the `wiki-history-ingest` router (`/wiki-history-ingest openclaw`).
+This skill can be invoked directly or via the `wiki-history-ingest` router (`/ow-wiki-history-ingest openclaw`).
 
 ## Before You Start
 

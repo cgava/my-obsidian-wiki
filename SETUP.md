@@ -28,7 +28,7 @@ Open this project in your coding agent and tell it what you want:
 |---|---|
 | "Set up my wiki" | `wiki-setup` |
 | "Ingest my documents from ~/research" | `wiki-ingest` |
-| "/wiki-history-ingest claude" or "/wiki-history-ingest codex" | `wiki-history-ingest` |
+| "/ow-wiki-history-ingest claude" or "/ow-wiki-history-ingest codex" | `wiki-history-ingest` |
 | "Import my Claude history" | `claude-history-ingest` |
 | "Import my Codex history" | `codex-history-ingest` |
 | "Process this ChatGPT export" | `data-ingest` |

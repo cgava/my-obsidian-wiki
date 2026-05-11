@@ -46,8 +46,8 @@ Skills live in `.skills/<name>/SKILL.md`. Match the user's intent to the right s
 | User says something like… | Skill |
 |---|---|
 | "set up my wiki" / "initialize" | `wiki-setup` |
-| "/wiki-history-ingest claude" / "/wiki-history-ingest codex" / "/wiki-history-ingest hermes" | `wiki-history-ingest` |
-| "/ingest-url <url>" / "add this URL" / "ingest this link" / "save this page" | `ingest-url` |
+| "/ow-wiki-history-ingest claude" / "/ow-wiki-history-ingest codex" / "/ow-wiki-history-ingest hermes" | `wiki-history-ingest` |
+| "/ow-ingest-url <url>" / "add this URL" / "ingest this link" / "save this page" | `ingest-url` |
 | "ingest" / "add this to the wiki" / "process these docs" | `wiki-ingest` |
 | "import my Claude history" / "mine my conversations" | `claude-history-ingest` |
 | "import my Codex history" / "mine my Codex sessions" | `codex-history-ingest` |
@@ -66,17 +66,17 @@ Skills live in `.skills/<name>/SKILL.md`. Match the user's intent to the right s
 | "update wiki" / "sync to wiki" / "save this to my wiki" | `wiki-update` |
 | "export wiki" / "export graph" / "graphml" / "neo4j" | `wiki-export` |
 | "color my graph" / "color code obsidian" / "color by tag/category/visibility" | `graph-colorize` |
-| "save this" / "/wiki-capture" / "capture this" / "file this conversation" | `wiki-capture` |
-| "/wiki-research [topic]" / "research X" / "find everything about Y" | `wiki-research` |
+| "save this" / "/ow-wiki-capture" / "capture this" / "file this conversation" | `wiki-capture` |
+| "/ow-wiki-research [topic]" / "research X" / "find everything about Y" | `wiki-research` |
 | "create a dashboard" / "vault dashboard" / "show all X as a table" / "dynamic view" | `wiki-dashboard` |
-| "synthesize my wiki" / "find connections" / "what concepts keep coming up together" / "/wiki-synthesize" | `wiki-synthesize` |
+| "synthesize my wiki" / "find connections" / "what concepts keep coming up together" / "/ow-wiki-synthesize" | `wiki-synthesize` |
 | "create a new skill" | `skill-creator` |
-| "/wiki-claude [topic]" / "/wiki-codex [topic]" / "/wiki-hermes [topic]" / "/wiki-openclaw [topic]" / "/wiki-copilot [topic]" | `wiki-agent` |
-| "/memory-bridge" / "browse codex memory" / "what did codex know about X" / "compare tool memories" / "cross-tool memory" | `memory-bridge` |
-| "/daily-update" / "morning sync" / "refresh the wiki index" / "set up the daily cron" / "install terminal notification" | `daily-update` |
-| "/impl-validator" / "check this implementation" / "validate what you did" / "is this correct?" | `impl-validator` |
-| "/wiki-switch NAME" / "switch to my work wiki" / "switch vault" / "change wiki" / "list my wikis" / "show my vaults" / "create a new vault config" | `wiki-switch` |
-| "/wiki-digest" / "what did I learn this week" / "weekly digest" / "knowledge summary" / "what's new in my wiki" / "summarize my recent learning" / "monthly review" | `wiki-digest` |
+| "/ow-wiki-claude [topic]" / "/ow-wiki-codex [topic]" / "/ow-wiki-hermes [topic]" / "/ow-wiki-openclaw [topic]" / "/ow-wiki-copilot [topic]" | `wiki-agent` |
+| "/ow-memory-bridge" / "browse codex memory" / "what did codex know about X" / "compare tool memories" / "cross-tool memory" | `memory-bridge` |
+| "/ow-daily-update" / "morning sync" / "refresh the wiki index" / "set up the daily cron" / "install terminal notification" | `daily-update` |
+| "/ow-impl-validator" / "check this implementation" / "validate what you did" / "is this correct?" | `impl-validator` |
+| "/ow-wiki-switch NAME" / "switch to my work wiki" / "switch vault" / "change wiki" / "list my wikis" / "show my vaults" / "create a new vault config" | `wiki-switch` |
+| "/ow-wiki-digest" / "what did I learn this week" / "weekly digest" / "knowledge summary" / "what's new in my wiki" / "summarize my recent learning" / "monthly review" | `wiki-digest` |
 
 ## Cross-Project Usage
 

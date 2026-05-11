@@ -15,7 +15,7 @@ description: >
 
 You are extracting knowledge from the user's past GitHub Copilot CLI conversations and distilling it into the Obsidian wiki. Conversations are rich but messy — your job is to find the signal and compile it.
 
-This skill can be invoked directly or via the `wiki-history-ingest` router (`/wiki-history-ingest copilot`).
+This skill can be invoked directly or via the `wiki-history-ingest` router (`/ow-wiki-history-ingest copilot`).
 
 ## Before You Start
 

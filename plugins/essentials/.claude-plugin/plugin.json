@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-wiki-essentials",
+  "version": "0.1.0",
+  "description": "Daily-use commands: capture conversations, sync project knowledge, query the wiki, check status, ingest URLs.",
+  "author": { "name": "cgava", "url": "https://github.com/cgava" },
+  "homepage": "https://github.com/cgava/obsidian-wiki",
+  "repository": "https://github.com/cgava/obsidian-wiki",
+  "license": "MIT",
+  "keywords": ["obsidian", "wiki", "capture", "query", "rag", "second-brain"],
+  "dependencies": ["obsidian-wiki-core"]
+}

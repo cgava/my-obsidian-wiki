@@ -47,22 +47,22 @@ Works with **any AI coding agent** that can read files — Claude Code, Cursor, 
 
 | Agent | Bootstrap | Skills Directory | Slash Commands |
 |---|---|---|---|
-| **[Claude Code](https://claude.ai/code)** | `CLAUDE.md` | `.claude/skills/` + `~/.claude/skills/` | ✅ `/wiki-ingest`, `/wiki-status`, etc. |
-| **[Cursor](https://cursor.com)** | `.cursor/rules/obsidian-wiki.mdc` | `.cursor/skills/` | ✅ `/wiki-ingest`, `/wiki-status`, etc. |
+| **[Claude Code](https://claude.ai/code)** | `CLAUDE.md` | `.claude/skills/` + `~/.claude/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-status`, etc. |
+| **[Cursor](https://cursor.com)** | `.cursor/rules/obsidian-wiki.mdc` | `.cursor/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-status`, etc. |
 | **[Windsurf](https://windsurf.com)** | `.windsurf/rules/obsidian-wiki.md` | `.windsurf/skills/` | ✅ via Cascade |
 | **[Codex (OpenAI)](https://openai.com/codex)** | `AGENTS.md` | `~/.codex/skills/` | `$wiki-ingest` (Codex uses `$`) |
-| **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** | `GEMINI.md` | `~/.gemini/skills/` | ✅ `/wiki-ingest`, `/wiki-query`, etc. |
+| **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** | `GEMINI.md` | `~/.gemini/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-query`, etc. |
 | **[Google Antigravity](https://antigravity.google)** | `.agent/rules/` + `.agent/workflows/` | `.agents/skills/` | ✅ via workflows registry |
-| **[Kiro IDE/CLI](https://kiro.dev)** | `.kiro/steering/obsidian-wiki.md` | `.kiro/skills/` + `~/.kiro/skills/` | ✅ `/wiki-ingest`, `/wiki-status`, etc. |
-| **[Hermes](https://hermes-agent.nousresearch.com)** | `.hermes.md` | `~/.hermes/skills/` | ✅ `/wiki-history-ingest hermes`, etc. |
-| **[OpenClaw](https://openclaw.ai)** | `AGENTS.md` | `~/.openclaw/skills/` + `~/.agents/skills/` | ✅ `/wiki-ingest`, `/wiki-history-ingest openclaw`, etc. |
-| **[OpenCode](https://opencode.ai)** | `AGENTS.md` | `~/.agents/skills/` | ✅ `/wiki-ingest`, `/wiki-query`, etc. |
+| **[Kiro IDE/CLI](https://kiro.dev)** | `.kiro/steering/obsidian-wiki.md` | `.kiro/skills/` + `~/.kiro/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-status`, etc. |
+| **[Hermes](https://hermes-agent.nousresearch.com)** | `.hermes.md` | `~/.hermes/skills/` | ✅ `/ow-wiki-history-ingest hermes`, etc. |
+| **[OpenClaw](https://openclaw.ai)** | `AGENTS.md` | `~/.openclaw/skills/` + `~/.agents/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-history-ingest openclaw`, etc. |
+| **[OpenCode](https://opencode.ai)** | `AGENTS.md` | `~/.agents/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-query`, etc. |
 | **[Aider](https://aider.chat)** | `AGENTS.md` | `~/.agents/skills/` | Describe intent in chat |
-| **[Factory Droid](https://factory.ai)** | `AGENTS.md` | `~/.agents/skills/` | ✅ `/wiki-ingest`, `/wiki-query`, etc. |
+| **[Factory Droid](https://factory.ai)** | `AGENTS.md` | `~/.agents/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-query`, etc. |
 | **[Trae](https://trae.ai)** / **Trae CN** | `AGENTS.md` | `~/.trae/skills/` / `~/.trae-cn/skills/` | ✅ via Agent tool |
 | **GitHub Copilot (VS Code)** | `.github/copilot-instructions.md` | — | Describe intent in chat |
-| **GitHub Copilot (CLI)** | — | `~/.copilot/skills/` | ✅ `/wiki-ingest`, `/wiki-query`, etc. |
-| **[Kilocode](https://kilo.ai/)** | `AGENTS.md` / `CLAUDE.md` | `.agents/skills/` + `.claude/skills/` | ✅ `/wiki-ingest`, `/wiki-status`, etc. |
+| **GitHub Copilot (CLI)** | — | `~/.copilot/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-query`, etc. |
+| **[Kilocode](https://kilo.ai/)** | `AGENTS.md` / `CLAUDE.md` | `.agents/skills/` + `.claude/skills/` | ✅ `/ow-wiki-ingest`, `/ow-wiki-status`, etc. |
 
 > Each agent has its own convention for discovering skills. `setup.sh` symlinks the canonical `.skills/` directory into each agent's expected location. You write skills once, every agent can use them.
 
@@ -81,7 +81,7 @@ cd /path/to/obsidian-wiki && claude "set up my wiki"
 <details>
 <summary>Cursor</summary>
 
-Skills are auto-discovered from `.cursor/skills/`. The `.cursor/rules/obsidian-wiki.mdc` file provides always-on context. Either run `setup.sh` or copy `.skills/*` to `.cursor/skills/`. Then type `/wiki-setup` in the chat.
+Skills are auto-discovered from `.cursor/skills/`. The `.cursor/rules/obsidian-wiki.mdc` file provides always-on context. Either run `setup.sh` or copy `.skills/*` to `.cursor/skills/`. Then type `/ow-wiki-setup` in the chat.
 </details>
 
 <details>
@@ -119,7 +119,7 @@ Always-on via `.agent/rules/` + `.agent/workflows/`. `setup.sh` ships both files
 <details>
 <summary>Kiro IDE/CLI</summary>
 
-Always-on via `.kiro/steering/*.md` with `inclusion: always`. `setup.sh` symlinks `.skills/*` into both `.kiro/skills/` and `~/.kiro/skills/`. Invoke with `/wiki-ingest`, `/wiki-query`, etc.
+Always-on via `.kiro/steering/*.md` with `inclusion: always`. `setup.sh` symlinks `.skills/*` into both `.kiro/skills/` and `~/.kiro/skills/`. Invoke with `/ow-wiki-ingest`, `/ow-wiki-query`, etc.
 </details>
 
 <details>
@@ -136,7 +136,7 @@ Reads `.hermes.md` first, then falls back to `AGENTS.md`. Skills discovered from
 ```bash
 cd /path/to/obsidian-wiki && hermes "set up my wiki"
 # Mine Hermes history into the wiki:
-/wiki-history-ingest hermes
+/ow-wiki-history-ingest hermes
 ```
 </details>
 
@@ -148,7 +148,7 @@ Reads `AGENTS.md` (priority 10). Discovers skills from `~/.openclaw/skills/` and
 ```bash
 cd /path/to/obsidian-wiki && openclaw "set up my wiki"
 # Mine OpenClaw history:
-/wiki-history-ingest openclaw
+/ow-wiki-history-ingest openclaw
 ```
 </details>
 
@@ -201,7 +201,7 @@ Modes: `by-tag` (default — top 10 tags), `by-category` (the seven vault folder
 
 - **Multi-agent ingest.** Documents, PDFs, Claude Code history (`~/.claude`), Codex sessions (`~/.codex/`), Hermes memories and sessions (`~/.hermes/`), OpenClaw MEMORY.md and sessions (`~/.openclaw/`), Windsurf data (`~/.windsurf`), ChatGPT exports, Slack logs, meeting transcripts, raw text. There are dedicated skills for Claude, Codex, Hermes, and OpenClaw history, plus a catch-all ingest skill for arbitrary text exports.
 
-- **Cross-agent targeted search.** `/wiki-claude`, `/wiki-codex`, `/wiki-hermes`, `/wiki-openclaw`, `/wiki-copilot` — query-driven ingest from a specific agent's raw history. Say `/wiki-codex "rust ownership"` while in Claude Code and it finds your Codex sessions about that topic, extracts the relevant conversation blobs, distills them into wiki pages, and returns a synthesized answer you can use immediately. Different from bulk ingest: this is topic-first, not session-first. Each agent has its own extraction strategy (Codex rollout events, Claude JSONL turns, OpenClaw's pre-synthesized `MEMORY.md`, etc.). Pair with `/memory-bridge diff` to see what each tool uniquely contributed to a topic.
+- **Cross-agent targeted search.** `/ow-wiki-claude`, `/ow-wiki-codex`, `/ow-wiki-hermes`, `/ow-wiki-openclaw`, `/ow-wiki-copilot` — query-driven ingest from a specific agent's raw history. Say `/ow-wiki-codex "rust ownership"` while in Claude Code and it finds your Codex sessions about that topic, extracts the relevant conversation blobs, distills them into wiki pages, and returns a synthesized answer you can use immediately. Different from bulk ingest: this is topic-first, not session-first. Each agent has its own extraction strategy (Codex rollout events, Claude JSONL turns, OpenClaw's pre-synthesized `MEMORY.md`, etc.). Pair with `/ow-memory-bridge diff` to see what each tool uniquely contributed to a topic.
 
 - **Audit and lint.** Find orphaned pages, broken wikilinks, stale content, contradictions, missing frontmatter. See a dashboard of what's been ingested vs what's pending.
 
@@ -262,34 +262,34 @@ Everything lives in `.skills/`. Each skill is a markdown file the agent reads wh
 
 | Skill                   | What it does                                      | Slash Command            |
 | ----------------------- | ------------------------------------------------- | ------------------------ |
-| `wiki-setup`            | Initialize vault structure                        | `/wiki-setup`            |
-| `wiki-ingest`           | Distill documents into wiki pages                 | `/wiki-ingest`           |
-| `wiki-history-ingest`   | Unified history router (`claude`, `codex`, or `hermes`) | `/wiki-history-ingest <claude|codex|hermes>` |
+| `wiki-setup`            | Initialize vault structure                        | `/ow-wiki-setup`            |
+| `wiki-ingest`           | Distill documents into wiki pages                 | `/ow-wiki-ingest`           |
+| `wiki-history-ingest`   | Unified history router (`claude`, `codex`, or `hermes`) | `/ow-wiki-history-ingest <claude|codex|hermes>` |
 | `claude-history-ingest` | Mine your `~/.claude` conversations and memories from Claude code and desktop  | `/claude-history-ingest` |
 | `codex-history-ingest`  | Mine your `~/.codex` sessions and rollout logs    | `/codex-history-ingest`  |
 | `hermes-history-ingest` | Mine your `~/.hermes` memories and sessions       | `/hermes-history-ingest` |
 | `openclaw-history-ingest` | Mine your `~/.openclaw` MEMORY.md and sessions  | `/openclaw-history-ingest` |
 | `copilot-history-ingest` | Mine your `~/.copilot` CLI session history       | `/copilot-history-ingest` |
 | `data-ingest`           | Ingest any text — chat exports, logs, transcripts | `/data-ingest`           |
-| `ingest-url`            | Fetch and ingest a URL directly into the wiki     | `/ingest-url <url>`      |
+| `ingest-url`            | Fetch and ingest a URL directly into the wiki     | `/ow-ingest-url <url>`      |
 | `obsidian-wiki-ingest`  | Project-scoped automation wrapper for wiki-ingest | `/obsidian-wiki-ingest`  |
-| `wiki-status`           | Show what's ingested, what's pending, the delta   | `/wiki-status`           |
-| `wiki-rebuild`          | Archive, rebuild from scratch, or restore         | `/wiki-rebuild`          |
-| `wiki-query`            | Answer questions from the wiki                    | `/wiki-query`            |
-| `wiki-lint`             | Find broken links, orphans, contradictions        | `/wiki-lint`             |
+| `wiki-status`           | Show what's ingested, what's pending, the delta   | `/ow-wiki-status`           |
+| `wiki-rebuild`          | Archive, rebuild from scratch, or restore         | `/ow-wiki-rebuild`          |
+| `wiki-query`            | Answer questions from the wiki                    | `/ow-wiki-query`            |
+| `wiki-lint`             | Find broken links, orphans, contradictions        | `/ow-wiki-lint`             |
 | `cross-linker`          | Auto-discover and insert missing wikilinks        | `/cross-linker`          |
 | `tag-taxonomy`          | Enforce consistent tag vocabulary across pages    | `/tag-taxonomy`          |
 | `llm-wiki`              | The core pattern and architecture reference       | `/llm-wiki`              |
-| `wiki-update`           | Sync current project's knowledge into the vault   | `/wiki-update`           |
-| `wiki-export`           | Export vault graph to JSON, GraphML, Neo4j, HTML  | `/wiki-export`           |
-| `wiki-capture`          | Save the current conversation as a wiki note      | `/wiki-capture`          |
-| `wiki-research`         | Autonomous multi-round web research, self-filed   | `/wiki-research [topic]` |
-| `wiki-dashboard`        | Create dynamic Obsidian Bases dashboard views     | `/wiki-dashboard`        |
-| `wiki-synthesize`       | Discover and fill synthesis gaps across concepts  | `/wiki-synthesize`       |
-| `wiki-agent`            | Query-driven ingest from a specific agent's history | `/wiki-claude [topic]`, `/wiki-codex [topic]`, etc. |
-| `memory-bridge`         | Browse and diff knowledge by which AI tool wrote it | `/memory-bridge`         |
-| `daily-update`          | Daily maintenance cycle — freshness, index, hot cache | `/daily-update`        |
-| `impl-validator`        | Validate an implementation against its stated goal | `/impl-validator`       |
+| `wiki-update`           | Sync current project's knowledge into the vault   | `/ow-wiki-update`           |
+| `wiki-export`           | Export vault graph to JSON, GraphML, Neo4j, HTML  | `/ow-wiki-export`           |
+| `wiki-capture`          | Save the current conversation as a wiki note      | `/ow-wiki-capture`          |
+| `wiki-research`         | Autonomous multi-round web research, self-filed   | `/ow-wiki-research [topic]` |
+| `wiki-dashboard`        | Create dynamic Obsidian Bases dashboard views     | `/ow-wiki-dashboard`        |
+| `wiki-synthesize`       | Discover and fill synthesis gaps across concepts  | `/ow-wiki-synthesize`       |
+| `wiki-agent`            | Query-driven ingest from a specific agent's history | `/ow-wiki-claude [topic]`, `/ow-wiki-codex [topic]`, etc. |
+| `memory-bridge`         | Browse and diff knowledge by which AI tool wrote it | `/ow-memory-bridge`         |
+| `daily-update`          | Daily maintenance cycle — freshness, index, hot cache | `/ow-daily-update`        |
+| `impl-validator`        | Validate an implementation against its stated goal | `/ow-impl-validator`       |
 | `graph-colorize`        | Color-code the Obsidian graph by tag/category/visibility | `/graph-colorize`   |
 | `skill-creator`         | Create new skills                                 | `/skill-creator`         |
 
@@ -403,15 +403,15 @@ cd ~/projects/my-cool-app
 claude
 
 # Write to the wiki: distill what you've learned
-> /wiki-update
+> /ow-wiki-update
 
 # Read from the wiki: pull context about anything you've captured before
-> /wiki-query what do I know about rate limiting?
+> /ow-wiki-query what do I know about rate limiting?
 ```
 
-`/wiki-update` reads your project, figures out what's worth keeping, and distills it into your Obsidian vault. Architecture decisions, patterns you discovered, key concepts, trade-offs you evaluated. It doesn't copy code or dump file listings. It distills the stuff you'd forget in 3 months. Next time you run it from the same project, it checks what changed since last sync (via git log) and only processes the delta.
+`/ow-wiki-update` reads your project, figures out what's worth keeping, and distills it into your Obsidian vault. Architecture decisions, patterns you discovered, key concepts, trade-offs you evaluated. It doesn't copy code or dump file listings. It distills the stuff you'd forget in 3 months. Next time you run it from the same project, it checks what changed since last sync (via git log) and only processes the delta.
 
-`/wiki-query` goes the other direction. You're working on something and you want to know what your wiki says about a topic. Maybe you solved a similar problem 2 months ago in a different project and the answer is already in your vault. The agent searches the wiki, reads the relevant pages, and gives you a synthesized answer with citations.
+`/ow-wiki-query` goes the other direction. You're working on something and you want to know what your wiki says about a topic. Maybe you solved a similar problem 2 months ago in a different project and the answer is already in your vault. The agent searches the wiki, reads the relevant pages, and gives you a synthesized answer with citations.
 
 Both skills follow the same Karpathy pattern as everything else. If a concept page already exists in the vault, it merges into it. Everything gets cross-linked with `[[wikilinks]]`, tracked in `.manifest.json`, and logged.
 

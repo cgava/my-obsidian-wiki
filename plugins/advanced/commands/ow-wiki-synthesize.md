@@ -1,0 +1,1 @@
+../../../commands/ow-wiki-synthesize.md

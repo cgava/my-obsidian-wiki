@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-wiki-maintenance",
+  "version": "0.1.0",
+  "description": "Keep the wiki healthy: lint, daily refresh cycle, cross-linker, tag taxonomy, rebuild from archive, implementation validation.",
+  "author": { "name": "cgava", "url": "https://github.com/cgava" },
+  "homepage": "https://github.com/cgava/obsidian-wiki",
+  "repository": "https://github.com/cgava/obsidian-wiki",
+  "license": "MIT",
+  "keywords": ["obsidian", "wiki", "maintenance", "lint", "tags", "graph-health"],
+  "dependencies": ["obsidian-wiki-core"]
+}

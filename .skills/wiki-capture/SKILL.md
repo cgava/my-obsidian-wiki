@@ -2,7 +2,7 @@
 name: wiki-capture
 description: >
   Save the current conversation as a permanent, structured wiki note. Use this skill when the user
-  says "save this", "/wiki-capture", "capture this", "file this conversation", "preserve this",
+  says "save this", "/ow-wiki-capture", "capture this", "file this conversation", "preserve this",
   "add this to my wiki", or wants to turn what was just discussed into lasting knowledge. The skill
   classifies the content, rewrites it as declarative knowledge (not a chat transcript), and places
   it in the correct vault category.

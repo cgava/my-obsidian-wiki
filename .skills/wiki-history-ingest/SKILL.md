@@ -2,7 +2,7 @@
 name: wiki-history-ingest
 description: >
   Unified wiki-history-ingest entrypoint for conversation/session sources. Use this when the user says
-  "/wiki-history-ingest claude", "/wiki-history-ingest copilot", "/wiki-history-ingest codex", or asks to
+  "/ow-wiki-history-ingest claude", "/ow-wiki-history-ingest copilot", "/ow-wiki-history-ingest codex", or asks to
   ingest agent history without naming the underlying skill. This router dispatches to the specialized history skill.
 ---
 
@@ -12,7 +12,7 @@ This is a thin router for **history sources only**. It does not replace `wiki-in
 
 ## Subcommands
 
-If the user invokes `/wiki-history-ingest <target>` (or equivalent text command), dispatch directly:
+If the user invokes `/ow-wiki-history-ingest <target>` (or equivalent text command), dispatch directly:
 
 | Subcommand | Route To |
 |---|---|
@@ -48,10 +48,10 @@ If the user invokes `/wiki-history-ingest <target>` (or equivalent text command)
 
 Examples:
 
-- `/wiki-history-ingest claude`
-- `/wiki-history-ingest copilot`
-- `/wiki-history-ingest codex`
-- `/wiki-history-ingest hermes`
-- `/wiki-history-ingest openclaw`
+- `/ow-wiki-history-ingest claude`
+- `/ow-wiki-history-ingest copilot`
+- `/ow-wiki-history-ingest codex`
+- `/ow-wiki-history-ingest hermes`
+- `/ow-wiki-history-ingest openclaw`
 - `$wiki-history-ingest claude` (agents that use `$skill` invocation)
 - `$wiki-history-ingest copilot`

@@ -1,0 +1,10 @@
+{
+  "name": "obsidian-wiki-core",
+  "version": "0.1.0",
+  "description": "Foundations: initialize and switch between Obsidian wiki vaults. Required base for all other obsidian-wiki-* plugins.",
+  "author": { "name": "cgava", "url": "https://github.com/cgava" },
+  "homepage": "https://github.com/cgava/obsidian-wiki",
+  "repository": "https://github.com/cgava/obsidian-wiki",
+  "license": "MIT",
+  "keywords": ["obsidian", "wiki", "knowledge-base", "karpathy", "llm-wiki", "core"]
+}

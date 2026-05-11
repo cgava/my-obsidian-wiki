@@ -2,7 +2,7 @@
 name: daily-update
 description: >
   Run the daily wiki maintenance cycle: check all source freshness, update the index, and regenerate hot.md.
-  Use this skill when the user says "/daily-update", "run the daily update", "update everything", "morning sync",
+  Use this skill when the user says "/ow-daily-update", "run the daily update", "update everything", "morning sync",
   "refresh the wiki index", or when triggered by the launchd cron at 9 AM. Also use to set up or verify the
   cron + terminal notification infrastructure for the first time ("set up the daily cron", "install the
   terminal notification", "how do I get the morning reminder?").
@@ -25,7 +25,7 @@ You run a lightweight maintenance pass over the wiki: check source freshness, re
 
 ## Modes
 
-### Run Mode (default — triggered by cron or `/daily-update`)
+### Run Mode (default — triggered by cron or `/ow-daily-update`)
 
 Execute the maintenance cycle:
 
@@ -92,8 +92,8 @@ Append to `$OBSIDIAN_VAULT_PATH/log.md`:
 - hot.md: refreshed / up to date
 
 Stale sources (run to sync):
-  /wiki-history-ingest claude   — N sessions since last ingest
-  /wiki-history-ingest codex    — N sessions since last ingest
+  /ow-wiki-history-ingest claude   — N sessions since last ingest
+  /ow-wiki-history-ingest codex    — N sessions since last ingest
 ```
 
 ### Setup Mode (triggered by "set up the daily cron" or "install terminal notification")
@@ -160,5 +160,5 @@ Tell the user:
 - The cron runs daily at 9 AM (or on next login if missed)
 - Terminal notifications appear when the wiki is >20 hours stale
 - State is stored in `~/.obsidian-wiki/state/<vault-id>/` — supports multiple vaults independently
-- They can run `/daily-update` anytime to force a sync
+- They can run `/ow-daily-update` anytime to force a sync
 - Logs go to `/tmp/obsidian-wiki-daily.log`

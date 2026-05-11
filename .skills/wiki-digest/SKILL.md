@@ -4,7 +4,7 @@ description: >
   Generate a periodic knowledge digest — a human-readable newsletter-style summary of what was
   learned, updated, and connected in your wiki over a specified period (day/week/month). Use when
   the user says "what did I learn this week", "give me a digest", "weekly summary", "knowledge
-  report", "what's new in my wiki", "/wiki-digest [period]", "summarize my recent learning", or
+  report", "what's new in my wiki", "/ow-wiki-digest [period]", "summarize my recent learning", or
   wants a readable overview of recent wiki activity. Distinct from wiki-status (which reports
   ingestion delta of sources) — wiki-digest summarizes *knowledge*, not sources.
 ---
@@ -141,8 +141,8 @@ Most active category: **[category/]** ([N pages added or updated])
 ## Open Threads
 
 - **Drafts to compile** ([count]): [[concepts/foo]], [[concepts/bar]] — still in draft lifecycle
-- **Ambiguous claims**: [N] `^[ambiguous]` markers across [M] pages — run `/wiki-synthesize` to resolve
-- **Unstaged notes**: [N] files in `_raw/` — run `/wiki-ingest _raw/` to promote them
+- **Ambiguous claims**: [N] `^[ambiguous]` markers across [M] pages — run `/ow-wiki-synthesize` to resolve
+- **Unstaged notes**: [N] files in `_raw/` — run `/ow-wiki-ingest _raw/` to promote them
 - **Taxonomy gaps**: Tags `#newtag1`, `#newtag2` used but not in taxonomy — run `/tag-taxonomy`
 
 *(Omit any subsection where count is 0.)*
@@ -164,7 +164,7 @@ Most active category: **[category/]** ([N pages added or updated])
 **Default (chat output):** Print the digest directly. At the end, ask:
 *"Want me to save this as `journal/digest-YYYY-MM-DD.md`?"*
 
-**If user prefixed with "save" or "write"** (e.g., `/wiki-digest save` or "generate and save my weekly digest"):
+**If user prefixed with "save" or "write"** (e.g., `/ow-wiki-digest save` or "generate and save my weekly digest"):
 - Write to `$OBSIDIAN_VAULT_PATH/journal/digest-YYYY-MM-DD.md` (weekly/monthly) or `journal/digest-YYYY-MM-DD-daily.md` (daily)
 - Add frontmatter:
   ```yaml

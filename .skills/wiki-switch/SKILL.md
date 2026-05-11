@@ -2,7 +2,7 @@
 name: wiki-switch
 description: >
   Switch between multiple Obsidian wiki vault profiles. Use this skill when the user says
-  "/wiki-switch NAME", "switch to my work wiki", "switch vault", "change wiki", "which wiki am I on",
+  "/ow-wiki-switch NAME", "switch to my work wiki", "switch vault", "change wiki", "which wiki am I on",
   "list my wikis", "show my vaults", "create a new vault config", or "add a new wiki profile".
   The skill manages named config files at ~/.obsidian-wiki/config.NAME and activates one by
   symlinking it to ~/.obsidian-wiki/config.
@@ -19,11 +19,11 @@ Parse the invocation and route to the right section:
 
 | Invocation | Action |
 |---|---|
-| `/wiki-switch <name>` | → **Switch** |
-| `/wiki-switch list` | → **List** |
-| `/wiki-switch show [name]` | → **Show** |
-| `/wiki-switch new <name>` | → **New** |
-| `/wiki-switch` (no args) | → **List** (treat as list) |
+| `/ow-wiki-switch <name>` | → **Switch** |
+| `/ow-wiki-switch list` | → **List** |
+| `/ow-wiki-switch show [name]` | → **Show** |
+| `/ow-wiki-switch new <name>` | → **New** |
+| `/ow-wiki-switch` (no args) | → **List** (treat as list) |
 
 ---
 
@@ -93,6 +93,6 @@ Scaffold a new vault config from the current active config as a template.
 7. Confirm:
    ```
    Created: ~/.obsidian-wiki/config.<name>
-   Run `/wiki-switch <name>` to activate it.
+   Run `/ow-wiki-switch <name>` to activate it.
    ```
    Do not switch automatically — let the user decide when to activate.

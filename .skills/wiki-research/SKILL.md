@@ -2,7 +2,7 @@
 name: wiki-research
 description: >
   Autonomously research a topic via multi-round web search, synthesize findings, and file structured
-  results into the Obsidian wiki. Use this skill when the user says "/wiki-research [topic]",
+  results into the Obsidian wiki. Use this skill when the user says "/ow-wiki-research [topic]",
   "research X", "find everything about Y", "do a deep dive on Z", "autonomous research on X",
   or wants comprehensive, web-sourced knowledge on a topic filed directly into their wiki.
 ---

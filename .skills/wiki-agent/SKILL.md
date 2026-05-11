@@ -2,7 +2,7 @@
 name: wiki-agent
 description: >
   Query-driven targeted ingest from a specific AI agent's raw history. Use this skill when the user
-  invokes /wiki-claude, /wiki-codex, /wiki-hermes, /wiki-openclaw, /wiki-copilot — with or without a
+  invokes /ow-wiki-claude, /ow-wiki-codex, /ow-wiki-hermes, /ow-wiki-openclaw, /ow-wiki-copilot — with or without a
   search topic. Different from wiki-history-ingest (which bulk-ingests everything new): this skill finds
   sessions about a SPECIFIC TOPIC in a specific agent's history and ingests just those, then returns a
   synthesized answer immediately usable in the current session. Primary use case: you're working in
@@ -23,11 +23,11 @@ Parse the invocation to determine the target agent and optional query:
 
 | Command | Target | Example |
 |---|---|---|
-| `/wiki-claude [query]` | Claude Code history | `/wiki-claude "how did I set up auth middleware"` |
-| `/wiki-codex [query]` | Codex CLI history | `/wiki-codex "rust ownership patterns"` |
-| `/wiki-hermes [query]` | Hermes agent history | `/wiki-hermes "memory architecture"` |
-| `/wiki-openclaw [query]` | OpenClaw history | `/wiki-openclaw "project planning approach"` |
-| `/wiki-copilot [query]` | Copilot chat history | `/wiki-copilot "test strategy for API routes"` |
+| `/ow-wiki-claude [query]` | Claude Code history | `/ow-wiki-claude "how did I set up auth middleware"` |
+| `/ow-wiki-codex [query]` | Codex CLI history | `/ow-wiki-codex "rust ownership patterns"` |
+| `/ow-wiki-hermes [query]` | Hermes agent history | `/ow-wiki-hermes "memory architecture"` |
+| `/ow-wiki-openclaw [query]` | OpenClaw history | `/ow-wiki-openclaw "project planning approach"` |
+| `/ow-wiki-copilot [query]` | Copilot chat history | `/ow-wiki-copilot "test strategy for API routes"` |
 
 If no query is given, default to **recent sessions mode**: ingest the last 5 unprocessed sessions from that agent and return a summary of what was found. This is equivalent to a focused `wiki-history-ingest` for that agent only.
 
@@ -240,13 +240,13 @@ Update `hot.md` with a one-line summary of what was ingested.
 These are the primary use cases this skill is designed for:
 
 **"I'm on Codex. What did I figure out about X in Claude?"**
-→ `/wiki-claude "X"` — finds Claude sessions about X, ingests them, returns the answer
+→ `/ow-wiki-claude "X"` — finds Claude sessions about X, ingests them, returns the answer
 
 **"I solved a bug in Hermes last week. I need that context now in Claude Code."**
-→ `/wiki-hermes "bug description"` — surfaces and ingests the Hermes session
+→ `/ow-wiki-hermes "bug description"` — surfaces and ingests the Hermes session
 
 **"What are all the approaches I've tried for X across all my tools?"**
-→ Run `/wiki-claude "X"`, `/wiki-codex "X"`, `/wiki-hermes "X"` in sequence — each ingests its slice, the wiki accumulates the cross-agent picture, then `/memory-bridge diff` shows what each tool uniquely contributed
+→ Run `/ow-wiki-claude "X"`, `/ow-wiki-codex "X"`, `/ow-wiki-hermes "X"` in sequence — each ingests its slice, the wiki accumulates the cross-agent picture, then `/ow-memory-bridge diff` shows what each tool uniquely contributed
 
 **No query — just "catch me up on recent Codex work"**
-→ `/wiki-codex` — ingests last 5 Codex sessions and returns a summary
+→ `/ow-wiki-codex` — ingests last 5 Codex sessions and returns a summary

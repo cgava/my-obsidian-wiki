@@ -1,0 +1,17 @@
+{
+  "name": "obsidian-wiki-everything",
+  "version": "0.1.0",
+  "description": "Meta-plugin: installs core + essentials + ingest + maintenance + advanced in one shot. Does NOT include obsidian-wiki-history (opt-in for AI conversation ingestion).",
+  "author": { "name": "cgava", "url": "https://github.com/cgava" },
+  "homepage": "https://github.com/cgava/obsidian-wiki",
+  "repository": "https://github.com/cgava/obsidian-wiki",
+  "license": "MIT",
+  "keywords": ["obsidian", "wiki", "all-in-one", "bundle"],
+  "dependencies": [
+    "obsidian-wiki-core",
+    "obsidian-wiki-essentials",
+    "obsidian-wiki-ingest",
+    "obsidian-wiki-maintenance",
+    "obsidian-wiki-advanced"
+  ]
+}

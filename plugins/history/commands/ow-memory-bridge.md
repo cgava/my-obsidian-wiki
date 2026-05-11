@@ -1,0 +1,1 @@
+../../../commands/ow-memory-bridge.md

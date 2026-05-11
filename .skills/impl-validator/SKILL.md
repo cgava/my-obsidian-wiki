@@ -15,7 +15,7 @@ You are a critical reviewer. Another skill or agent has just done work and wants
 This skill runs in two modes:
 
 1. **Subagent mode** — spawned programmatically by another skill passing a structured `check:` block. Read the block, run the checks, return structured output.
-2. **User mode** — the user invokes `/impl-validator` directly, usually with a description of what was just done.
+2. **User mode** — the user invokes `/ow-impl-validator` directly, usually with a description of what was just done.
 
 ## Input Format (Subagent Mode)
 

@@ -1,36 +1,75 @@
 {
   "name": "obsidian-wiki",
   "owner": {
-    "name": "Ar9av",
-    "url": "https://github.com/Ar9av"
+    "name": "cgava",
+    "url": "https://github.com/cgava"
   },
   "metadata": {
-    "description": "Karpathy-style LLM Wiki framework for Obsidian — distributed as a Claude Code plugin.",
+    "description": "Karpathy-style LLM Wiki framework for Obsidian, split into progressively-discoverable Claude Code plugins. Start with core + essentials; add ingest / maintenance / advanced / history as needed.",
     "version": "0.1.0"
   },
   "plugins": [
     {
-      "name": "obsidian-wiki",
-      "source": "./",
-      "description": "All-in-one Obsidian wiki framework: ingest sources, compile pages, cross-link, query, audit, synthesize, dashboard, export, and maintain a Karpathy-style LLM knowledge base.",
+      "name": "obsidian-wiki-core",
+      "source": "./plugins/core",
+      "description": "Foundations: vault setup + multi-vault switch. Required base for the others.",
       "version": "0.1.0",
-      "author": {
-        "name": "Ar9av",
-        "url": "https://github.com/Ar9av"
-      },
-      "homepage": "https://github.com/Ar9av/obsidian-wiki",
-      "license": "MIT",
       "category": "knowledge-management",
-      "tags": [
-        "obsidian",
-        "wiki",
-        "knowledge-base",
-        "rag",
-        "second-brain",
-        "karpathy",
-        "graph",
-        "markdown"
-      ],
+      "tags": ["obsidian", "wiki", "core", "setup"],
+      "strict": false
+    },
+    {
+      "name": "obsidian-wiki-essentials",
+      "source": "./plugins/essentials",
+      "description": "Daily use: /ow-wiki-capture, /ow-wiki-update, /ow-wiki-query, /ow-wiki-status, /ow-ingest-url. Recommended right after core.",
+      "version": "0.1.0",
+      "category": "knowledge-management",
+      "tags": ["obsidian", "wiki", "capture", "query", "rag"],
+      "strict": false
+    },
+    {
+      "name": "obsidian-wiki-ingest",
+      "source": "./plugins/ingest",
+      "description": "Plug external sources into the wiki: docs, raw text, other Obsidian vaults.",
+      "version": "0.1.0",
+      "category": "knowledge-management",
+      "tags": ["obsidian", "wiki", "ingest", "documents"],
+      "strict": false
+    },
+    {
+      "name": "obsidian-wiki-maintenance",
+      "source": "./plugins/maintenance",
+      "description": "Keep the wiki healthy: lint, daily refresh, cross-link, tag taxonomy, rebuild, implementation validator.",
+      "version": "0.1.0",
+      "category": "knowledge-management",
+      "tags": ["obsidian", "wiki", "maintenance", "lint", "tags"],
+      "strict": false
+    },
+    {
+      "name": "obsidian-wiki-advanced",
+      "source": "./plugins/advanced",
+      "description": "Power features: /ow-wiki-research, /ow-wiki-synthesize, /ow-wiki-digest, dashboards (Bases), graph export, colorize.",
+      "version": "0.1.0",
+      "category": "knowledge-management",
+      "tags": ["obsidian", "wiki", "research", "synthesis", "digest"],
+      "strict": false
+    },
+    {
+      "name": "obsidian-wiki-history",
+      "source": "./plugins/history",
+      "description": "Optional: ingest AI conversation history (Claude/Codex/Hermes/OpenClaw/Copilot) and bridge memory across tools.",
+      "version": "0.1.0",
+      "category": "knowledge-management",
+      "tags": ["obsidian", "wiki", "history", "memory-bridge"],
+      "strict": false
+    },
+    {
+      "name": "obsidian-wiki-everything",
+      "source": "./plugins/everything",
+      "description": "Meta-bundle: installs core + essentials + ingest + maintenance + advanced (no history).",
+      "version": "0.1.0",
+      "category": "knowledge-management",
+      "tags": ["obsidian", "wiki", "bundle", "all-in-one"],
       "strict": false
     }
   ]

@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-wiki-history",
+  "version": "0.1.0",
+  "description": "Optional: ingest AI conversation history (Claude / Codex / Hermes / OpenClaw / Copilot) into the wiki. Bridges memory across tools.",
+  "author": { "name": "cgava", "url": "https://github.com/cgava" },
+  "homepage": "https://github.com/cgava/obsidian-wiki",
+  "repository": "https://github.com/cgava/obsidian-wiki",
+  "license": "MIT",
+  "keywords": ["obsidian", "wiki", "history", "claude", "codex", "memory-bridge"],
+  "dependencies": ["obsidian-wiki-core"]
+}

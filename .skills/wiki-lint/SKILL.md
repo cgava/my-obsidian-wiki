@@ -255,7 +255,7 @@ Identify high-value synthesis opportunities the wiki is missing — concept pair
 - Flag pairs with co-occurrence ≥ 3 that have no existing synthesis page
 
 **How to fix:**
-- Run `/wiki-synthesize` to automatically discover and fill the top gaps
+- Run `/ow-wiki-synthesize` to automatically discover and fill the top gaps
 
 ## Output Format
 
@@ -313,8 +313,8 @@ Concept pairs that co-occur frequently but have no synthesis page:
 
 | Pair | Co-occurrence | Suggested Action |
 |---|---|---|
-| [[Caching]] × [[Consistency]] | 5 pages | Run `/wiki-synthesize` |
-| [[Testing]] × [[Observability]] | 3 pages | Run `/wiki-synthesize` |
+| [[Caching]] × [[Consistency]] | 5 pages | Run `/ow-wiki-synthesize` |
+| [[Testing]] × [[Observability]] | 3 pages | Run `/ow-wiki-synthesize` |
 ```
 
 ## After Linting

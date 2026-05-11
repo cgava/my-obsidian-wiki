@@ -2,7 +2,7 @@
 name: memory-bridge
 description: >
   Browse and compare wiki knowledge by which AI tool originally produced it. Use this skill when the user
-  says "/memory-bridge", "browse codex memory", "what did codex know about X", "show me claude knowledge",
+  says "/ow-memory-bridge", "browse codex memory", "what did codex know about X", "show me claude knowledge",
   "cross-tool memory", "what does hermes know that claude doesn't", "show me knowledge from <tool>",
   "compare my AI tool memories", or wants to explore knowledge gaps between tools. Works from any project.
   Diff mode ("what's different", "unique to codex", "gaps between tools") is the killer feature — it surfaces
@@ -25,11 +25,11 @@ Parse the user's invocation to determine mode:
 
 | Invocation | Mode |
 |---|---|
-| `/memory-bridge <tool>` | **Browse** — list all wiki pages sourced from `<tool>` |
-| `/memory-bridge <tool> "<topic>"` | **Search** — pages from `<tool>` that mention `<topic>` |
-| `/memory-bridge diff` | **Diff** — pages unique to each tool; overlap; blind spots |
-| `/memory-bridge diff <tool-a> <tool-b>` | **Diff** — compare two specific tools |
-| `/memory-bridge map` | **Map** — full origin matrix: every page × every tool that touched it |
+| `/ow-memory-bridge <tool>` | **Browse** — list all wiki pages sourced from `<tool>` |
+| `/ow-memory-bridge <tool> "<topic>"` | **Search** — pages from `<tool>` that mention `<topic>` |
+| `/ow-memory-bridge diff` | **Diff** — pages unique to each tool; overlap; blind spots |
+| `/ow-memory-bridge diff <tool-a> <tool-b>` | **Diff** — compare two specific tools |
+| `/ow-memory-bridge map` | **Map** — full origin matrix: every page × every tool that touched it |
 
 Recognized tool names: `claude`, `codex`, `hermes`, `openclaw`, `copilot`, `manual` (hand-written), `ingest` (wiki-ingest documents).
 
@@ -159,4 +159,4 @@ Append to `$OBSIDIAN_VAULT_PATH/log.md`:
 - Always show page counts so the user can calibrate how much knowledge is in each tool's silo.
 - Use `[[wikilinks]]` for page references (or standard Markdown links if `OBSIDIAN_LINK_FORMAT=markdown` is set).
 - In diff mode, call out the most *surprising* asymmetry explicitly — that's the insight the user came for.
-- If `.manifest.json` is empty or missing, say so clearly and suggest running `/wiki-history-ingest` first.
+- If `.manifest.json` is empty or missing, say so clearly and suggest running `/ow-wiki-history-ingest` first.

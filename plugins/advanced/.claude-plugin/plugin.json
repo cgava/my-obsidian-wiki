@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-wiki-advanced",
+  "version": "0.1.0",
+  "description": "Higher-tier features: autonomous research, cross-cutting synthesis discovery, periodic digests, dashboards (Bases), graph export, graph colorization.",
+  "author": { "name": "cgava", "url": "https://github.com/cgava" },
+  "homepage": "https://github.com/cgava/obsidian-wiki",
+  "repository": "https://github.com/cgava/obsidian-wiki",
+  "license": "MIT",
+  "keywords": ["obsidian", "wiki", "research", "synthesis", "digest", "dashboard", "export"],
+  "dependencies": ["obsidian-wiki-core"]
+}
