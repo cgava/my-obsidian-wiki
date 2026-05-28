@@ -39,10 +39,10 @@
     {
       "name": "obsidian-wiki-maintenance",
       "source": "./plugins/maintenance",
-      "description": "Keep the wiki healthy: lint, daily refresh, cross-link, tag taxonomy, rebuild, implementation validator.",
-      "version": "0.1.0",
+      "description": "Keep the wiki healthy: lint, daily refresh, cross-link, tag taxonomy, taxonomy-driven enrichment, rebuild, implementation validator.",
+      "version": "0.2.0",
       "category": "knowledge-management",
-      "tags": ["obsidian", "wiki", "maintenance", "lint", "tags"],
+      "tags": ["obsidian", "wiki", "maintenance", "lint", "tags", "enrich"],
       "strict": false
     },
     {
