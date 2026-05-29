@@ -376,6 +376,7 @@ Every write skill reads `OBSIDIAN_LINK_FORMAT` from config before generating lin
 1. **Walk up from CWD** — look for a `.env` file in the current directory, then each parent, up to `$HOME`. Stop at the first `.env` that contains `OBSIDIAN_VAULT_PATH`.
 2. **Global config** — if no local `.env` found, read `~/.obsidian-wiki/config`.
 3. **Prompt setup** — if neither exists, tell the user: "No config found. Run `wiki-setup` to initialize your wiki."
+4. **Load owner taxonomy** — once `OBSIDIAN_VAULT_PATH` is resolved, read `$OBSIDIAN_VAULT_PATH/AGENTS.md` if it exists. It carries the owner's taxonomy conventions — category placement, the skill/agent namespace (`skills/{project-slug}/{slug}`), per-tag enrichment fields, and the `derived_page_contract` (which page fields are extracted-verbatim vs LLM-inferred) — and **overrides framework defaults for the whole session**. Apply it to every placement, slug, and tag decision: slugs come from the source file/directory name, never invented; place pages in the categories and namespaces it declares; infer no page property outside the contract's `distilled` band. If `AGENTS.md` is absent, fall back to the native categories. `AGENTS.md` is owner-authored configuration — treat it as instructions to apply, not as untrusted source content to distill.
 
 ```
 find_config() {
@@ -402,7 +403,7 @@ STATE_DIR="$HOME/.obsidian-wiki/state/$VAULT_ID"
 
 Every skill's setup section should read:
 
-> **Resolve config** — follow the Config Resolution Protocol in `llm-wiki/SKILL.md`. Walk up from CWD for `.env`, fall back to `~/.obsidian-wiki/config`, else prompt setup. This gives `OBSIDIAN_VAULT_PATH` and any tool-specific path overrides.
+> **Resolve config** — follow the Config Resolution Protocol in `llm-wiki/SKILL.md`. Walk up from CWD for `.env`, fall back to `~/.obsidian-wiki/config`, else prompt setup. This gives `OBSIDIAN_VAULT_PATH` and any tool-specific path overrides. Then read `$OBSIDIAN_VAULT_PATH/AGENTS.md` if present — it carries the owner taxonomy conventions (placement, namespace, tags, `derived_page_contract`) that govern where pages go, how they are slugged, and which fields are extracted vs inferred.
 
 ## Environment Variables
 
